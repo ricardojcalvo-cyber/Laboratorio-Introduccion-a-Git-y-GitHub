@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi primer proyecto con Git</title>
+
+  <!-- Tipografías (si no hay internet, se usan las de respaldo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --fondo: #f4f6f8;
+      --tarjeta: #ffffff;
+      --tinta: #1c2733;
+      --tinta-suave: #52606d;
+      --linea: #d3dae1;
+      --git: #f05032;
+      --git-oscuro: #c93a1f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 3rem 1.25rem;
+      background: var(--fondo);
+      color: var(--tinta);
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 2.5rem 2.25rem 3rem;
+      background: var(--tarjeta);
+      border: 1px solid var(--linea);
+      border-radius: 6px;
+    }
+
+    h1, h2, h3 {
+      font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 2.9rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin-top: 0.75rem;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--tinta-suave);
+    }
+
+    h3 {
+      margin: 2.5rem 0 1rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    header {
+      padding-bottom: 1.75rem;
+      border-bottom: 3px solid var(--git);
+    }
+
+    p { margin: 1.5rem 0 0; }
+
+    /* Lista con aspecto de historial de commits */
+    .ventajas {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 2rem;
+      position: relative;
+    }
+
+    .ventajas::before {
+      content: "";
+      position: absolute;
+      left: 0.5rem;
+      top: 0.8rem;
+      bottom: 0.8rem;
+      width: 2px;
+      background: var(--linea);
+    }
+
+    .ventajas li {
+      position: relative;
+      margin-bottom: 1rem;
+    }
+
+    .ventajas li:last-child { margin-bottom: 0; }
+
+    .ventajas li::before {
+      content: "";
+      position: absolute;
+      left: -1.8rem;
+      top: 0.55rem;
+      width: 0.75rem;
+      height: 0.75rem;
+      background: var(--tarjeta);
+      border: 3px solid var(--git);
+      border-radius: 50%;
+    }
+
+    .ventajas strong {
+      font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+      font-weight: 600;
+    }
+
+    .boton {
+      display: inline-block;
+      margin-top: 2.5rem;
+      padding: 0.7rem 1.4rem;
+      background: var(--git);
+      color: #ffffff;
+      font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    .boton:hover { background: var(--git-oscuro); }
+
+    .boton:focus-visible {
+      outline: 3px solid var(--tinta);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 480px) {
+      main { padding: 1.75rem 1.25rem 2.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Introducción a Git y GitHub</h1>
+      <h2>Ricardo Jose Calvo Vargas</h2>
+    </header>
+
+    <p>
+      Git es un sistema de control de versiones distribuido que registra los
+      cambios que haces en tus archivos a lo largo del tiempo. Con él puedes
+      volver a una versión anterior, probar ideas sin romper lo que ya
+      funciona y trabajar en equipo sin pisarte los cambios.
+    </p>
+
+    <h3>Ventajas de usar Git</h3>
+    <ul class="ventajas">
+      <li><strong>Historial completo:</strong> cada cambio queda guardado con su autor, fecha y descripción.</li>
+      <li><strong>Deshacer errores:</strong> puedes regresar a cualquier versión anterior de tu proyecto.</li>
+      <li><strong>Trabajo en paralelo:</strong> las ramas permiten desarrollar nuevas ideas sin afectar la versión principal.</li>
+      <li><strong>Colaboración:</strong> varias personas pueden trabajar en el mismo proyecto de forma ordenada.</li>
+      <li><strong>Funciona sin internet:</strong> casi todo el trabajo se hace en tu computadora.</li>
+    </ul>
+
+    <a class="boton" href="https://github.com" target="_blank" rel="noopener noreferrer">
+      Visitar GitHub
+    </a>
+  </main>
+</body>
+</html>
